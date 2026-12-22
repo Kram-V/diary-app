@@ -1,1 +1,5 @@
-ErrorDocument 404 /diary-app/not-found.php
+ErrorDocument 404 /not-found.php
+
+<Files ".env">
+    Require all denied
+</Files>
